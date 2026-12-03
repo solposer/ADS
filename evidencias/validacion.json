@@ -1,0 +1,3907 @@
+{
+  "entrenamiento": {
+    "origen": "DUMMY 2023–noviembre 2026 · semilla 1092026",
+    "corte": "Entrenamiento 2023–2024; prueba 2025 (sin mezcla aleatoria)",
+    "packing": {
+      "n_train": 774,
+      "n_test": 387,
+      "positivos_test": 76,
+      "modelo": {
+        "accuracy": 0.6537,
+        "precision": 0.3187,
+        "recall": 0.6711,
+        "f1": 0.4322,
+        "auc": 0.7149,
+        "matriz": [
+          [
+            202,
+            109
+          ],
+          [
+            25,
+            51
+          ]
+        ]
+      },
+      "referencia": {
+        "accuracy": 0.8036,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "auc": 0.5,
+        "matriz": [
+          [
+            311,
+            0
+          ],
+          [
+            76,
+            0
+          ]
+        ]
+      },
+      "umbral": 0.5
+    },
+    "eta": {
+      "n_train": 774,
+      "n_test": 387,
+      "modelo": {
+        "mae": 4.526,
+        "rmse": 7.172,
+        "dentro_10": 0.938
+      },
+      "referencia": {
+        "mae": 15.087,
+        "rmse": 24.328,
+        "dentro_10": 0.553
+      }
+    },
+    "ruteo": {
+      "rutas": 199,
+      "base_km": 23643.46,
+      "opt_km": 14379.65,
+      "ahorro_pct": 39.18,
+      "violaciones": 0
+    },
+    "trimestres": [
+      {
+        "periodo": "2023-T1",
+        "pedidos": 84,
+        "incidencias": 13,
+        "rutas": 12,
+        "base_km": 1523.25,
+        "opt_km": 903.63,
+        "ahorro_pct": 40.68,
+        "packing_f1": null,
+        "eta_mae": null,
+        "eta_base_mae": null
+      },
+      {
+        "periodo": "2023-T2",
+        "pedidos": 84,
+        "incidencias": 14,
+        "rutas": 12,
+        "base_km": 1275.15,
+        "opt_km": 812.15,
+        "ahorro_pct": 36.31,
+        "packing_f1": null,
+        "eta_mae": null,
+        "eta_base_mae": null
+      },
+      {
+        "periodo": "2023-T3",
+        "pedidos": 101,
+        "incidencias": 14,
+        "rutas": 13,
+        "base_km": 1465.65,
+        "opt_km": 953.07,
+        "ahorro_pct": 34.97,
+        "packing_f1": null,
+        "eta_mae": null,
+        "eta_base_mae": null
+      },
+      {
+        "periodo": "2023-T4",
+        "pedidos": 118,
+        "incidencias": 36,
+        "rutas": 14,
+        "base_km": 1812.05,
+        "opt_km": 1030.72,
+        "ahorro_pct": 43.12,
+        "packing_f1": null,
+        "eta_mae": null,
+        "eta_base_mae": null
+      },
+      {
+        "periodo": "2024-T1",
+        "pedidos": 84,
+        "incidencias": 15,
+        "rutas": 12,
+        "base_km": 1233.63,
+        "opt_km": 840.91,
+        "ahorro_pct": 31.83,
+        "packing_f1": null,
+        "eta_mae": null,
+        "eta_base_mae": null
+      },
+      {
+        "periodo": "2024-T2",
+        "pedidos": 84,
+        "incidencias": 13,
+        "rutas": 12,
+        "base_km": 1475.96,
+        "opt_km": 861.49,
+        "ahorro_pct": 41.63,
+        "packing_f1": null,
+        "eta_mae": null,
+        "eta_base_mae": null
+      },
+      {
+        "periodo": "2024-T3",
+        "pedidos": 101,
+        "incidencias": 19,
+        "rutas": 13,
+        "base_km": 1569.35,
+        "opt_km": 985.9,
+        "ahorro_pct": 37.18,
+        "packing_f1": null,
+        "eta_mae": null,
+        "eta_base_mae": null
+      },
+      {
+        "periodo": "2024-T4",
+        "pedidos": 118,
+        "incidencias": 27,
+        "rutas": 14,
+        "base_km": 1796.3,
+        "opt_km": 1034.6,
+        "ahorro_pct": 42.4,
+        "packing_f1": null,
+        "eta_mae": null,
+        "eta_base_mae": null
+      },
+      {
+        "periodo": "2025-T1",
+        "pedidos": 84,
+        "incidencias": 9,
+        "rutas": 12,
+        "base_km": 1497.5,
+        "opt_km": 859.9,
+        "ahorro_pct": 42.58,
+        "packing_f1": 0.3226,
+        "eta_mae": 3.861,
+        "eta_base_mae": 10.907
+      },
+      {
+        "periodo": "2025-T2",
+        "pedidos": 84,
+        "incidencias": 17,
+        "rutas": 12,
+        "base_km": 1481.4,
+        "opt_km": 884.51,
+        "ahorro_pct": 40.29,
+        "packing_f1": 0.4651,
+        "eta_mae": 4.86,
+        "eta_base_mae": 15.014
+      },
+      {
+        "periodo": "2025-T3",
+        "pedidos": 101,
+        "incidencias": 17,
+        "rutas": 13,
+        "base_km": 1436.13,
+        "opt_km": 897.56,
+        "ahorro_pct": 37.5,
+        "packing_f1": 0.375,
+        "eta_mae": 4.047,
+        "eta_base_mae": 12.865
+      },
+      {
+        "periodo": "2025-T4",
+        "pedidos": 118,
+        "incidencias": 33,
+        "rutas": 14,
+        "base_km": 1988.52,
+        "opt_km": 1080.18,
+        "ahorro_pct": 45.68,
+        "packing_f1": 0.4737,
+        "eta_mae": 5.174,
+        "eta_base_mae": 20.016
+      },
+      {
+        "periodo": "2026-T1",
+        "pedidos": 84,
+        "incidencias": 12,
+        "rutas": 12,
+        "base_km": 1226.73,
+        "opt_km": 842.41,
+        "ahorro_pct": 31.33,
+        "packing_f1": null,
+        "eta_mae": null,
+        "eta_base_mae": null
+      },
+      {
+        "periodo": "2026-T2",
+        "pedidos": 84,
+        "incidencias": 16,
+        "rutas": 12,
+        "base_km": 1340.54,
+        "opt_km": 830.41,
+        "ahorro_pct": 38.05,
+        "packing_f1": null,
+        "eta_mae": null,
+        "eta_base_mae": null
+      },
+      {
+        "periodo": "2026-T3",
+        "pedidos": 101,
+        "incidencias": 23,
+        "rutas": 13,
+        "base_km": 1580.43,
+        "opt_km": 936.62,
+        "ahorro_pct": 40.74,
+        "packing_f1": null,
+        "eta_mae": null,
+        "eta_base_mae": null
+      },
+      {
+        "periodo": "2026-T4",
+        "pedidos": 73,
+        "incidencias": 12,
+        "rutas": 9,
+        "base_km": 940.88,
+        "opt_km": 625.57,
+        "ahorro_pct": 33.51,
+        "packing_f1": null,
+        "eta_mae": null,
+        "eta_base_mae": null
+      }
+    ],
+    "ejecucion_id": "f54072b7-b283-4477-80b3-62fe33a038d4",
+    "fecha_hora": "2026-11-27 21:03:35-05:00"
+  },
+  "validacion": {
+    "2025": {
+      "n": 387,
+      "packing": {
+        "accuracy": 0.6537,
+        "precision": 0.3187,
+        "recall": 0.6711,
+        "f1": 0.4322,
+        "auc": 0.7149,
+        "matriz": [
+          [
+            202,
+            109
+          ],
+          [
+            25,
+            51
+          ]
+        ]
+      },
+      "logistica": {
+        "accuracy": 0.6408,
+        "precision": 0.2941,
+        "recall": 0.5921,
+        "f1": 0.393,
+        "auc": 0.6774,
+        "matriz": [
+          [
+            203,
+            108
+          ],
+          [
+            31,
+            45
+          ]
+        ]
+      },
+      "eta": {
+        "mae": 4.526,
+        "rmse": 7.172,
+        "dentro_10": 0.938
+      },
+      "base": {
+        "mae": 15.087,
+        "rmse": 24.328,
+        "dentro_10": 0.553
+      },
+      "costos": {
+        "2": [
+          159,
+          152
+        ],
+        "5": [
+          234,
+          380
+        ],
+        "10": [
+          359,
+          760
+        ]
+      }
+    },
+    "2026": {
+      "n": 342,
+      "packing": {
+        "accuracy": 0.7076,
+        "precision": 0.3471,
+        "recall": 0.6667,
+        "f1": 0.4565,
+        "auc": 0.7362,
+        "matriz": [
+          [
+            200,
+            79
+          ],
+          [
+            21,
+            42
+          ]
+        ]
+      },
+      "logistica": {
+        "accuracy": 0.6696,
+        "precision": 0.3016,
+        "recall": 0.6032,
+        "f1": 0.4021,
+        "auc": 0.7213,
+        "matriz": [
+          [
+            191,
+            88
+          ],
+          [
+            25,
+            38
+          ]
+        ]
+      },
+      "eta": {
+        "mae": 4.035,
+        "rmse": 5.658,
+        "dentro_10": 0.9503
+      },
+      "base": {
+        "mae": 12.185,
+        "rmse": 19.343,
+        "dentro_10": 0.6082
+      },
+      "costos": {
+        "2": [
+          121,
+          126
+        ],
+        "5": [
+          184,
+          315
+        ],
+        "10": [
+          289,
+          630
+        ]
+      }
+    },
+    "encadenado": {
+      "rutas": 46,
+      "paradas": 342,
+      "mae": 10.20729727826511,
+      "ultima": 13.26782149384058
+    }
+  },
+  "escenarios": {
+    "baja": {
+      "modelo": {
+        "asignados": 10,
+        "camiones": 1,
+        "km": 78.6,
+        "km_pedido": 7.86,
+        "costo_estimado": 257.19,
+        "atrasos_fecha": 0,
+        "rutas": [
+          {
+            "placa": "SIM-3",
+            "vehiculo_id": 1002,
+            "kg": 390.0,
+            "m3": 4.44,
+            "uso_kg": 78.0,
+            "uso_m3": 55.5,
+            "km": 78.6,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00010",
+                "pedido_id": 90,
+                "eta": "2026-11-27 08:10:18",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00003",
+                "pedido_id": 83,
+                "eta": "2026-11-27 08:33:27",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00005",
+                "pedido_id": 85,
+                "eta": "2026-11-27 08:54:59",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00008",
+                "pedido_id": 88,
+                "eta": "2026-11-27 09:51:46",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00007",
+                "pedido_id": 87,
+                "eta": "2026-11-27 10:21:41",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00004",
+                "pedido_id": 84,
+                "eta": "2026-11-27 11:33:58",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00001",
+                "pedido_id": 81,
+                "eta": "2026-11-27 11:57:17",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00009",
+                "pedido_id": 89,
+                "eta": "2026-11-27 12:48:56",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00002",
+                "pedido_id": 82,
+                "eta": "2026-11-27 13:22:08",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00006",
+                "pedido_id": 86,
+                "eta": "2026-11-27 14:06:34",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          }
+        ]
+      },
+      "referencia": {
+        "asignados": 10,
+        "camiones": 1,
+        "km": 174.9,
+        "km_pedido": 17.49,
+        "costo_estimado": 449.81,
+        "atrasos_fecha": 0,
+        "rutas": [
+          {
+            "placa": "SIM-1",
+            "vehiculo_id": 1000,
+            "kg": 390.0,
+            "m3": 4.44,
+            "uso_kg": 78.0,
+            "uso_m3": 55.5,
+            "km": 174.9,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00001",
+                "pedido_id": 81,
+                "eta": "2026-11-27 09:09:42",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00002",
+                "pedido_id": 82,
+                "eta": "2026-11-27 10:11:13",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00003",
+                "pedido_id": 83,
+                "eta": "2026-11-27 10:55:58",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00004",
+                "pedido_id": 84,
+                "eta": "2026-11-27 12:18:40",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00005",
+                "pedido_id": 85,
+                "eta": "2026-11-27 13:41:23",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00006",
+                "pedido_id": 86,
+                "eta": "2026-11-27 14:04:43",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00007",
+                "pedido_id": 87,
+                "eta": "2026-11-27 15:11:51",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00008",
+                "pedido_id": 88,
+                "eta": "2026-11-27 15:41:40",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00009",
+                "pedido_id": 89,
+                "eta": "2026-11-27 16:33:23",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00010",
+                "pedido_id": 90,
+                "eta": "2026-11-27 17:34:13",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          }
+        ]
+      },
+      "fifo_rutas": {
+        "asignados": 10,
+        "camiones": 1,
+        "km": 78.6,
+        "km_pedido": 7.86,
+        "costo_estimado": 257.19,
+        "atrasos_fecha": 0,
+        "rutas": [
+          {
+            "placa": "SIM-1",
+            "vehiculo_id": 1000,
+            "kg": 390.0,
+            "m3": 4.44,
+            "uso_kg": 78.0,
+            "uso_m3": 55.5,
+            "km": 78.6,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00010",
+                "pedido_id": 90,
+                "eta": "2026-11-27 08:10:18",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00003",
+                "pedido_id": 83,
+                "eta": "2026-11-27 08:33:27",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00005",
+                "pedido_id": 85,
+                "eta": "2026-11-27 08:54:59",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00008",
+                "pedido_id": 88,
+                "eta": "2026-11-27 09:51:46",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00007",
+                "pedido_id": 87,
+                "eta": "2026-11-27 10:21:41",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00004",
+                "pedido_id": 84,
+                "eta": "2026-11-27 11:33:58",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00001",
+                "pedido_id": 81,
+                "eta": "2026-11-27 11:57:17",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00009",
+                "pedido_id": 89,
+                "eta": "2026-11-27 12:48:56",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00002",
+                "pedido_id": 82,
+                "eta": "2026-11-27 13:22:08",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00006",
+                "pedido_id": 86,
+                "eta": "2026-11-27 14:06:34",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          }
+        ]
+      },
+      "total": 10,
+      "no_asignados": [],
+      "solver": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "optimalidad_asignacion": true,
+      "brecha": 0.0,
+      "supuestos": "Costo ilustrativo S/100 por vehículo + S/2/km; MILP usa proxy radial, no óptimo global de rutas. ETA encadenado con 13 min de servicio; sin tráfico vial real ni ventanas horarias.",
+      "salida": "2026-11-27 08:00:00",
+      "trafico": "MODERADO",
+      "recomendacion_id": 6
+    },
+    "media": {
+      "modelo": {
+        "asignados": 25,
+        "camiones": 3,
+        "km": 203.0,
+        "km_pedido": 8.12,
+        "costo_estimado": 706.0,
+        "atrasos_fecha": 0,
+        "rutas": [
+          {
+            "placa": "SIM-1",
+            "vehiculo_id": 1000,
+            "kg": 467.0,
+            "m3": 5.26,
+            "uso_kg": 93.4,
+            "uso_m3": 65.75,
+            "km": 67.69,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00010",
+                "pedido_id": 90,
+                "eta": "2026-11-27 08:10:18",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00006",
+                "pedido_id": 86,
+                "eta": "2026-11-27 08:33:27",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00003",
+                "pedido_id": 83,
+                "eta": "2026-11-27 08:54:59",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00005",
+                "pedido_id": 85,
+                "eta": "2026-11-27 09:16:41",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00007",
+                "pedido_id": 87,
+                "eta": "2026-11-27 10:21:57",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00014",
+                "pedido_id": 94,
+                "eta": "2026-11-27 11:18:23",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00011",
+                "pedido_id": 91,
+                "eta": "2026-11-27 11:41:32",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00021",
+                "pedido_id": 101,
+                "eta": "2026-11-27 12:03:46",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00025",
+                "pedido_id": 105,
+                "eta": "2026-11-27 12:37:46",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00019",
+                "pedido_id": 99,
+                "eta": "2026-11-27 12:59:22",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00023",
+                "pedido_id": 103,
+                "eta": "2026-11-27 13:32:30",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00016",
+                "pedido_id": 96,
+                "eta": "2026-11-27 13:59:03",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          },
+          {
+            "placa": "SIM-3",
+            "vehiculo_id": 1002,
+            "kg": 492.0,
+            "m3": 5.56,
+            "uso_kg": 98.4,
+            "uso_m3": 69.5,
+            "km": 87.03,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00017",
+                "pedido_id": 97,
+                "eta": "2026-11-27 08:12:14",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00008",
+                "pedido_id": 88,
+                "eta": "2026-11-27 09:08:54",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00015",
+                "pedido_id": 95,
+                "eta": "2026-11-27 09:30:37",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00018",
+                "pedido_id": 98,
+                "eta": "2026-11-27 10:07:26",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00024",
+                "pedido_id": 104,
+                "eta": "2026-11-27 10:30:47",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00022",
+                "pedido_id": 102,
+                "eta": "2026-11-27 11:14:48",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00020",
+                "pedido_id": 100,
+                "eta": "2026-11-27 11:40:33",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00013",
+                "pedido_id": 93,
+                "eta": "2026-11-27 12:32:15",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00004",
+                "pedido_id": 84,
+                "eta": "2026-11-27 12:55:15",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00001",
+                "pedido_id": 81,
+                "eta": "2026-11-27 13:18:29",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00009",
+                "pedido_id": 89,
+                "eta": "2026-11-27 14:10:09",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00002",
+                "pedido_id": 82,
+                "eta": "2026-11-27 14:43:21",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          },
+          {
+            "placa": "SIM-5",
+            "vehiculo_id": 1004,
+            "kg": 3.0,
+            "m3": 0.04,
+            "uso_kg": 0.6,
+            "uso_m3": 0.5,
+            "km": 48.28,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00012",
+                "pedido_id": 92,
+                "eta": "2026-11-27 09:02:44",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          }
+        ]
+      },
+      "referencia": {
+        "asignados": 25,
+        "camiones": 3,
+        "km": 465.41,
+        "km_pedido": 18.62,
+        "costo_estimado": 1230.81,
+        "atrasos_fecha": 0,
+        "rutas": [
+          {
+            "placa": "SIM-1",
+            "vehiculo_id": 1000,
+            "kg": 451.0,
+            "m3": 5.17,
+            "uso_kg": 90.2,
+            "uso_m3": 64.62,
+            "km": 231.74,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00001",
+                "pedido_id": 81,
+                "eta": "2026-11-27 09:09:42",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00002",
+                "pedido_id": 82,
+                "eta": "2026-11-27 10:11:13",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00003",
+                "pedido_id": 83,
+                "eta": "2026-11-27 10:55:58",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00004",
+                "pedido_id": 84,
+                "eta": "2026-11-27 12:18:40",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00005",
+                "pedido_id": 85,
+                "eta": "2026-11-27 13:41:23",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00006",
+                "pedido_id": 86,
+                "eta": "2026-11-27 14:04:43",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00007",
+                "pedido_id": 87,
+                "eta": "2026-11-27 15:11:51",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00008",
+                "pedido_id": 88,
+                "eta": "2026-11-27 15:41:40",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00009",
+                "pedido_id": 89,
+                "eta": "2026-11-27 16:33:23",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00010",
+                "pedido_id": 90,
+                "eta": "2026-11-27 17:34:13",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00011",
+                "pedido_id": 91,
+                "eta": "2026-11-27 18:39:49",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00012",
+                "pedido_id": 92,
+                "eta": "2026-11-27 19:36:42",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          },
+          {
+            "placa": "SIM-2",
+            "vehiculo_id": 1001,
+            "kg": 453.0,
+            "m3": 5.0,
+            "uso_kg": 60.4,
+            "uso_m3": 41.67,
+            "km": 209.97,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00013",
+                "pedido_id": 93,
+                "eta": "2026-11-27 09:09:42",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00014",
+                "pedido_id": 94,
+                "eta": "2026-11-27 09:52:34",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00015",
+                "pedido_id": 95,
+                "eta": "2026-11-27 10:52:36",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00016",
+                "pedido_id": 96,
+                "eta": "2026-11-27 12:03:32",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00017",
+                "pedido_id": 97,
+                "eta": "2026-11-27 12:48:00",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00018",
+                "pedido_id": 98,
+                "eta": "2026-11-27 13:59:18",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00019",
+                "pedido_id": 99,
+                "eta": "2026-11-27 14:58:08",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00020",
+                "pedido_id": 100,
+                "eta": "2026-11-27 15:37:14",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00021",
+                "pedido_id": 101,
+                "eta": "2026-11-27 16:16:15",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00022",
+                "pedido_id": 102,
+                "eta": "2026-11-27 17:00:22",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00023",
+                "pedido_id": 103,
+                "eta": "2026-11-27 17:52:13",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00024",
+                "pedido_id": 104,
+                "eta": "2026-11-27 19:03:39",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          },
+          {
+            "placa": "SIM-3",
+            "vehiculo_id": 1002,
+            "kg": 58.0,
+            "m3": 0.69,
+            "uso_kg": 11.6,
+            "uso_m3": 8.62,
+            "km": 23.69,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00025",
+                "pedido_id": 105,
+                "eta": "2026-11-27 08:32:57",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          }
+        ]
+      },
+      "fifo_rutas": {
+        "asignados": 25,
+        "camiones": 3,
+        "km": 193.86,
+        "km_pedido": 7.75,
+        "costo_estimado": 687.72,
+        "atrasos_fecha": 0,
+        "rutas": [
+          {
+            "placa": "SIM-1",
+            "vehiculo_id": 1000,
+            "kg": 451.0,
+            "m3": 5.17,
+            "uso_kg": 90.2,
+            "uso_m3": 64.62,
+            "km": 81.05,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00010",
+                "pedido_id": 90,
+                "eta": "2026-11-27 08:10:18",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00003",
+                "pedido_id": 83,
+                "eta": "2026-11-27 08:33:27",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00005",
+                "pedido_id": 85,
+                "eta": "2026-11-27 08:54:59",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00008",
+                "pedido_id": 88,
+                "eta": "2026-11-27 09:51:46",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00007",
+                "pedido_id": 87,
+                "eta": "2026-11-27 10:21:41",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00012",
+                "pedido_id": 92,
+                "eta": "2026-11-27 10:51:43",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00004",
+                "pedido_id": 84,
+                "eta": "2026-11-27 12:03:02",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00001",
+                "pedido_id": 81,
+                "eta": "2026-11-27 12:26:16",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00011",
+                "pedido_id": 91,
+                "eta": "2026-11-27 13:11:49",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00009",
+                "pedido_id": 89,
+                "eta": "2026-11-27 13:33:55",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00002",
+                "pedido_id": 82,
+                "eta": "2026-11-27 14:07:07",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00006",
+                "pedido_id": 86,
+                "eta": "2026-11-27 14:51:32",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          },
+          {
+            "placa": "SIM-2",
+            "vehiculo_id": 1001,
+            "kg": 453.0,
+            "m3": 5.0,
+            "uso_kg": 60.4,
+            "uso_m3": 41.67,
+            "km": 89.12,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00017",
+                "pedido_id": 97,
+                "eta": "2026-11-27 08:12:14",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00015",
+                "pedido_id": 95,
+                "eta": "2026-11-27 09:10:35",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00018",
+                "pedido_id": 98,
+                "eta": "2026-11-27 09:47:24",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00024",
+                "pedido_id": 104,
+                "eta": "2026-11-27 10:10:45",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00022",
+                "pedido_id": 102,
+                "eta": "2026-11-27 10:54:46",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00020",
+                "pedido_id": 100,
+                "eta": "2026-11-27 11:20:31",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00013",
+                "pedido_id": 93,
+                "eta": "2026-11-27 12:12:13",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00014",
+                "pedido_id": 94,
+                "eta": "2026-11-27 12:55:27",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00021",
+                "pedido_id": 101,
+                "eta": "2026-11-27 13:24:49",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00019",
+                "pedido_id": 99,
+                "eta": "2026-11-27 13:58:52",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00023",
+                "pedido_id": 103,
+                "eta": "2026-11-27 14:32:01",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00016",
+                "pedido_id": 96,
+                "eta": "2026-11-27 14:58:33",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          },
+          {
+            "placa": "SIM-3",
+            "vehiculo_id": 1002,
+            "kg": 58.0,
+            "m3": 0.69,
+            "uso_kg": 11.6,
+            "uso_m3": 8.62,
+            "km": 23.69,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00025",
+                "pedido_id": 105,
+                "eta": "2026-11-27 08:32:57",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          }
+        ]
+      },
+      "total": 25,
+      "no_asignados": [],
+      "solver": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "optimalidad_asignacion": true,
+      "brecha": 0.0,
+      "supuestos": "Costo ilustrativo S/100 por vehículo + S/2/km; MILP usa proxy radial, no óptimo global de rutas. ETA encadenado con 13 min de servicio; sin tráfico vial real ni ventanas horarias.",
+      "salida": "2026-11-27 08:00:00",
+      "trafico": "MODERADO",
+      "recomendacion_id": 7
+    },
+    "alta": {
+      "modelo": {
+        "asignados": 50,
+        "camiones": 5,
+        "km": 289.28,
+        "km_pedido": 5.79,
+        "costo_estimado": 1078.57,
+        "atrasos_fecha": 0,
+        "rutas": [
+          {
+            "placa": "SIM-1",
+            "vehiculo_id": 1000,
+            "kg": 487.0,
+            "m3": 5.71,
+            "uso_kg": 97.4,
+            "uso_m3": 71.38,
+            "km": 81.06,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00047",
+                "pedido_id": 127,
+                "eta": "2026-11-27 08:32:08",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00016",
+                "pedido_id": 96,
+                "eta": "2026-11-27 08:53:39",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00037",
+                "pedido_id": 117,
+                "eta": "2026-11-27 09:15:27",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00021",
+                "pedido_id": 101,
+                "eta": "2026-11-27 09:54:25",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00033",
+                "pedido_id": 113,
+                "eta": "2026-11-27 10:16:05",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00009",
+                "pedido_id": 89,
+                "eta": "2026-11-27 10:37:51",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00035",
+                "pedido_id": 115,
+                "eta": "2026-11-27 11:09:13",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00044",
+                "pedido_id": 124,
+                "eta": "2026-11-27 11:47:31",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00001",
+                "pedido_id": 81,
+                "eta": "2026-11-27 12:10:35",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00004",
+                "pedido_id": 84,
+                "eta": "2026-11-27 12:33:50",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00041",
+                "pedido_id": 121,
+                "eta": "2026-11-27 13:28:28",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00008",
+                "pedido_id": 88,
+                "eta": "2026-11-27 14:12:25",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          },
+          {
+            "placa": "SIM-2",
+            "vehiculo_id": 1001,
+            "kg": 131.0,
+            "m3": 1.43,
+            "uso_kg": 17.47,
+            "uso_m3": 11.92,
+            "km": 33.43,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00046",
+                "pedido_id": 126,
+                "eta": "2026-11-27 08:08:58",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00010",
+                "pedido_id": 90,
+                "eta": "2026-11-27 08:30:29",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00005",
+                "pedido_id": 85,
+                "eta": "2026-11-27 08:55:36",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00002",
+                "pedido_id": 82,
+                "eta": "2026-11-27 09:40:36",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00023",
+                "pedido_id": 103,
+                "eta": "2026-11-27 10:13:29",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00039",
+                "pedido_id": 119,
+                "eta": "2026-11-27 10:35:09",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00030",
+                "pedido_id": 110,
+                "eta": "2026-11-27 10:57:32",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00050",
+                "pedido_id": 130,
+                "eta": "2026-11-27 11:20:51",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00036",
+                "pedido_id": 116,
+                "eta": "2026-11-27 12:04:54",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          },
+          {
+            "placa": "SIM-3",
+            "vehiculo_id": 1002,
+            "kg": 498.0,
+            "m3": 5.44,
+            "uso_kg": 99.6,
+            "uso_m3": 68.0,
+            "km": 83.97,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00045",
+                "pedido_id": 125,
+                "eta": "2026-11-27 08:38:32",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00048",
+                "pedido_id": 128,
+                "eta": "2026-11-27 09:18:41",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00007",
+                "pedido_id": 87,
+                "eta": "2026-11-27 09:42:25",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00026",
+                "pedido_id": 106,
+                "eta": "2026-11-27 10:17:06",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00043",
+                "pedido_id": 123,
+                "eta": "2026-11-27 10:58:05",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00022",
+                "pedido_id": 102,
+                "eta": "2026-11-27 11:19:41",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00020",
+                "pedido_id": 100,
+                "eta": "2026-11-27 11:45:26",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00034",
+                "pedido_id": 114,
+                "eta": "2026-11-27 12:35:37",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00013",
+                "pedido_id": 93,
+                "eta": "2026-11-27 12:57:12",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00040",
+                "pedido_id": 120,
+                "eta": "2026-11-27 13:18:48",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00014",
+                "pedido_id": 94,
+                "eta": "2026-11-27 14:00:52",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00019",
+                "pedido_id": 99,
+                "eta": "2026-11-27 14:40:34",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          },
+          {
+            "placa": "SIM-4",
+            "vehiculo_id": 1003,
+            "kg": 209.0,
+            "m3": 2.47,
+            "uso_kg": 27.87,
+            "uso_m3": 20.58,
+            "km": 9.76,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00028",
+                "pedido_id": 108,
+                "eta": "2026-11-27 08:08:31",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00017",
+                "pedido_id": 97,
+                "eta": "2026-11-27 08:38:05",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00031",
+                "pedido_id": 111,
+                "eta": "2026-11-27 09:03:49",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00003",
+                "pedido_id": 83,
+                "eta": "2026-11-27 09:25:31",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00006",
+                "pedido_id": 86,
+                "eta": "2026-11-27 09:47:13",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          },
+          {
+            "placa": "SIM-5",
+            "vehiculo_id": 1004,
+            "kg": 457.5,
+            "m3": 5.14,
+            "uso_kg": 91.5,
+            "uso_m3": 64.25,
+            "km": 81.06,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00025",
+                "pedido_id": 105,
+                "eta": "2026-11-27 08:32:57",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00011",
+                "pedido_id": 91,
+                "eta": "2026-11-27 09:09:33",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00029",
+                "pedido_id": 109,
+                "eta": "2026-11-27 09:31:21",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00038",
+                "pedido_id": 118,
+                "eta": "2026-11-27 10:15:29",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00027",
+                "pedido_id": 107,
+                "eta": "2026-11-27 10:37:10",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00049",
+                "pedido_id": 129,
+                "eta": "2026-11-27 11:26:58",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00012",
+                "pedido_id": 92,
+                "eta": "2026-11-27 12:05:58",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00032",
+                "pedido_id": 112,
+                "eta": "2026-11-27 12:28:55",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00042",
+                "pedido_id": 122,
+                "eta": "2026-11-27 12:50:30",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00024",
+                "pedido_id": 104,
+                "eta": "2026-11-27 13:13:29",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00018",
+                "pedido_id": 98,
+                "eta": "2026-11-27 13:36:41",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00015",
+                "pedido_id": 95,
+                "eta": "2026-11-27 14:14:02",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          }
+        ]
+      },
+      "referencia": {
+        "asignados": 50,
+        "camiones": 5,
+        "km": 878.11,
+        "km_pedido": 17.56,
+        "costo_estimado": 2256.21,
+        "atrasos_fecha": 0,
+        "rutas": [
+          {
+            "placa": "SIM-1",
+            "vehiculo_id": 1000,
+            "kg": 451.0,
+            "m3": 5.17,
+            "uso_kg": 90.2,
+            "uso_m3": 64.62,
+            "km": 231.74,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00001",
+                "pedido_id": 81,
+                "eta": "2026-11-27 09:09:42",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00002",
+                "pedido_id": 82,
+                "eta": "2026-11-27 10:11:13",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00003",
+                "pedido_id": 83,
+                "eta": "2026-11-27 10:55:58",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00004",
+                "pedido_id": 84,
+                "eta": "2026-11-27 12:18:40",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00005",
+                "pedido_id": 85,
+                "eta": "2026-11-27 13:41:23",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00006",
+                "pedido_id": 86,
+                "eta": "2026-11-27 14:04:43",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00007",
+                "pedido_id": 87,
+                "eta": "2026-11-27 15:11:51",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00008",
+                "pedido_id": 88,
+                "eta": "2026-11-27 15:41:40",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00009",
+                "pedido_id": 89,
+                "eta": "2026-11-27 16:33:23",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00010",
+                "pedido_id": 90,
+                "eta": "2026-11-27 17:34:13",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00011",
+                "pedido_id": 91,
+                "eta": "2026-11-27 18:39:49",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00012",
+                "pedido_id": 92,
+                "eta": "2026-11-27 19:36:42",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          },
+          {
+            "placa": "SIM-2",
+            "vehiculo_id": 1001,
+            "kg": 453.0,
+            "m3": 5.0,
+            "uso_kg": 60.4,
+            "uso_m3": 41.67,
+            "km": 209.97,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00013",
+                "pedido_id": 93,
+                "eta": "2026-11-27 09:09:42",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00014",
+                "pedido_id": 94,
+                "eta": "2026-11-27 09:52:34",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00015",
+                "pedido_id": 95,
+                "eta": "2026-11-27 10:52:36",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00016",
+                "pedido_id": 96,
+                "eta": "2026-11-27 12:03:32",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00017",
+                "pedido_id": 97,
+                "eta": "2026-11-27 12:48:00",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00018",
+                "pedido_id": 98,
+                "eta": "2026-11-27 13:59:18",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00019",
+                "pedido_id": 99,
+                "eta": "2026-11-27 14:58:08",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00020",
+                "pedido_id": 100,
+                "eta": "2026-11-27 15:37:14",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00021",
+                "pedido_id": 101,
+                "eta": "2026-11-27 16:16:15",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00022",
+                "pedido_id": 102,
+                "eta": "2026-11-27 17:00:22",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00023",
+                "pedido_id": 103,
+                "eta": "2026-11-27 17:52:13",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00024",
+                "pedido_id": 104,
+                "eta": "2026-11-27 19:03:39",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          },
+          {
+            "placa": "SIM-3",
+            "vehiculo_id": 1002,
+            "kg": 291.5,
+            "m3": 3.53,
+            "uso_kg": 58.3,
+            "uso_m3": 44.12,
+            "km": 197.71,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00025",
+                "pedido_id": 105,
+                "eta": "2026-11-27 08:32:57",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00026",
+                "pedido_id": 106,
+                "eta": "2026-11-27 09:33:36",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00027",
+                "pedido_id": 107,
+                "eta": "2026-11-27 10:40:30",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00028",
+                "pedido_id": 108,
+                "eta": "2026-11-27 12:03:12",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00029",
+                "pedido_id": 109,
+                "eta": "2026-11-27 13:07:43",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00030",
+                "pedido_id": 110,
+                "eta": "2026-11-27 13:50:49",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00031",
+                "pedido_id": 111,
+                "eta": "2026-11-27 14:42:28",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00032",
+                "pedido_id": 112,
+                "eta": "2026-11-27 15:58:19",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00033",
+                "pedido_id": 113,
+                "eta": "2026-11-27 16:58:58",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00034",
+                "pedido_id": 114,
+                "eta": "2026-11-27 17:43:23",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00035",
+                "pedido_id": 115,
+                "eta": "2026-11-27 18:23:08",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00036",
+                "pedido_id": 116,
+                "eta": "2026-11-27 19:33:03",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          },
+          {
+            "placa": "SIM-4",
+            "vehiculo_id": 1003,
+            "kg": 571.0,
+            "m3": 6.32,
+            "uso_kg": 76.13,
+            "uso_m3": 52.67,
+            "km": 192.22,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00037",
+                "pedido_id": 117,
+                "eta": "2026-11-27 08:38:19",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00038",
+                "pedido_id": 118,
+                "eta": "2026-11-27 09:40:07",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00039",
+                "pedido_id": 119,
+                "eta": "2026-11-27 10:41:37",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00040",
+                "pedido_id": 120,
+                "eta": "2026-11-27 11:42:17",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00041",
+                "pedido_id": 121,
+                "eta": "2026-11-27 12:33:58",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00042",
+                "pedido_id": 122,
+                "eta": "2026-11-27 13:17:51",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00043",
+                "pedido_id": 123,
+                "eta": "2026-11-27 14:00:36",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00044",
+                "pedido_id": 124,
+                "eta": "2026-11-27 14:52:15",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00045",
+                "pedido_id": 125,
+                "eta": "2026-11-27 15:47:54",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00046",
+                "pedido_id": 126,
+                "eta": "2026-11-27 16:42:13",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00047",
+                "pedido_id": 127,
+                "eta": "2026-11-27 17:33:52",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00048",
+                "pedido_id": 128,
+                "eta": "2026-11-27 18:36:49",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          },
+          {
+            "placa": "SIM-5",
+            "vehiculo_id": 1004,
+            "kg": 16.0,
+            "m3": 0.17,
+            "uso_kg": 3.2,
+            "uso_m3": 2.12,
+            "km": 46.45,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00049",
+                "pedido_id": 129,
+                "eta": "2026-11-27 08:57:53",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00050",
+                "pedido_id": 130,
+                "eta": "2026-11-27 09:55:44",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          }
+        ]
+      },
+      "fifo_rutas": {
+        "asignados": 50,
+        "camiones": 5,
+        "km": 385.1,
+        "km_pedido": 7.7,
+        "costo_estimado": 1270.19,
+        "atrasos_fecha": 0,
+        "rutas": [
+          {
+            "placa": "SIM-1",
+            "vehiculo_id": 1000,
+            "kg": 451.0,
+            "m3": 5.17,
+            "uso_kg": 90.2,
+            "uso_m3": 64.62,
+            "km": 81.05,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00010",
+                "pedido_id": 90,
+                "eta": "2026-11-27 08:10:18",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00003",
+                "pedido_id": 83,
+                "eta": "2026-11-27 08:33:27",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00005",
+                "pedido_id": 85,
+                "eta": "2026-11-27 08:54:59",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00008",
+                "pedido_id": 88,
+                "eta": "2026-11-27 09:51:46",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00007",
+                "pedido_id": 87,
+                "eta": "2026-11-27 10:21:41",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00012",
+                "pedido_id": 92,
+                "eta": "2026-11-27 10:51:43",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00004",
+                "pedido_id": 84,
+                "eta": "2026-11-27 12:03:02",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00001",
+                "pedido_id": 81,
+                "eta": "2026-11-27 12:26:16",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00011",
+                "pedido_id": 91,
+                "eta": "2026-11-27 13:11:49",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00009",
+                "pedido_id": 89,
+                "eta": "2026-11-27 13:33:55",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00002",
+                "pedido_id": 82,
+                "eta": "2026-11-27 14:07:07",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00006",
+                "pedido_id": 86,
+                "eta": "2026-11-27 14:51:32",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          },
+          {
+            "placa": "SIM-2",
+            "vehiculo_id": 1001,
+            "kg": 453.0,
+            "m3": 5.0,
+            "uso_kg": 60.4,
+            "uso_m3": 41.67,
+            "km": 89.12,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00017",
+                "pedido_id": 97,
+                "eta": "2026-11-27 08:12:14",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00015",
+                "pedido_id": 95,
+                "eta": "2026-11-27 09:10:35",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00018",
+                "pedido_id": 98,
+                "eta": "2026-11-27 09:47:24",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00024",
+                "pedido_id": 104,
+                "eta": "2026-11-27 10:10:45",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00022",
+                "pedido_id": 102,
+                "eta": "2026-11-27 10:54:46",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00020",
+                "pedido_id": 100,
+                "eta": "2026-11-27 11:20:31",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00013",
+                "pedido_id": 93,
+                "eta": "2026-11-27 12:12:13",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00014",
+                "pedido_id": 94,
+                "eta": "2026-11-27 12:55:27",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00021",
+                "pedido_id": 101,
+                "eta": "2026-11-27 13:24:49",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00019",
+                "pedido_id": 99,
+                "eta": "2026-11-27 13:58:52",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00023",
+                "pedido_id": 103,
+                "eta": "2026-11-27 14:32:01",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00016",
+                "pedido_id": 96,
+                "eta": "2026-11-27 14:58:33",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          },
+          {
+            "placa": "SIM-3",
+            "vehiculo_id": 1002,
+            "kg": 291.5,
+            "m3": 3.53,
+            "uso_kg": 58.3,
+            "uso_m3": 44.12,
+            "km": 80.55,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00031",
+                "pedido_id": 111,
+                "eta": "2026-11-27 08:16:24",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00026",
+                "pedido_id": 106,
+                "eta": "2026-11-27 09:32:08",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00032",
+                "pedido_id": 112,
+                "eta": "2026-11-27 09:53:50",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00034",
+                "pedido_id": 114,
+                "eta": "2026-11-27 10:59:20",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00027",
+                "pedido_id": 107,
+                "eta": "2026-11-27 11:20:56",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00035",
+                "pedido_id": 115,
+                "eta": "2026-11-27 11:59:52",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00029",
+                "pedido_id": 109,
+                "eta": "2026-11-27 12:22:37",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00033",
+                "pedido_id": 113,
+                "eta": "2026-11-27 12:45:51",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00025",
+                "pedido_id": 105,
+                "eta": "2026-11-27 13:19:44",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00030",
+                "pedido_id": 110,
+                "eta": "2026-11-27 13:56:45",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00036",
+                "pedido_id": 116,
+                "eta": "2026-11-27 14:41:17",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00028",
+                "pedido_id": 108,
+                "eta": "2026-11-27 15:02:52",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          },
+          {
+            "placa": "SIM-4",
+            "vehiculo_id": 1003,
+            "kg": 571.0,
+            "m3": 6.32,
+            "uso_kg": 76.13,
+            "uso_m3": 52.67,
+            "km": 87.92,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00046",
+                "pedido_id": 126,
+                "eta": "2026-11-27 08:08:58",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00045",
+                "pedido_id": 125,
+                "eta": "2026-11-27 09:03:09",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00048",
+                "pedido_id": 128,
+                "eta": "2026-11-27 09:43:17",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00042",
+                "pedido_id": 122,
+                "eta": "2026-11-27 10:21:41",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00043",
+                "pedido_id": 123,
+                "eta": "2026-11-27 11:03:54",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00041",
+                "pedido_id": 121,
+                "eta": "2026-11-27 11:25:31",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00038",
+                "pedido_id": 118,
+                "eta": "2026-11-27 12:17:14",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00040",
+                "pedido_id": 120,
+                "eta": "2026-11-27 12:38:49",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00044",
+                "pedido_id": 124,
+                "eta": "2026-11-27 13:02:26",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00037",
+                "pedido_id": 117,
+                "eta": "2026-11-27 13:59:08",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00047",
+                "pedido_id": 127,
+                "eta": "2026-11-27 14:22:22",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00039",
+                "pedido_id": 119,
+                "eta": "2026-11-27 14:45:18",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          },
+          {
+            "placa": "SIM-5",
+            "vehiculo_id": 1004,
+            "kg": 16.0,
+            "m3": 0.17,
+            "uso_kg": 3.2,
+            "uso_m3": 2.12,
+            "km": 46.45,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00050",
+                "pedido_id": 130,
+                "eta": "2026-11-27 08:31:04",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00049",
+                "pedido_id": 129,
+                "eta": "2026-11-27 09:28:55",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          }
+        ]
+      },
+      "total": 50,
+      "no_asignados": [],
+      "solver": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "optimalidad_asignacion": true,
+      "brecha": 0.0,
+      "supuestos": "Costo ilustrativo S/100 por vehículo + S/2/km; MILP usa proxy radial, no óptimo global de rutas. ETA encadenado con 13 min de servicio; sin tráfico vial real ni ventanas horarias.",
+      "salida": "2026-11-27 08:00:00",
+      "trafico": "MODERADO",
+      "recomendacion_id": 8
+    },
+    "volumen": {
+      "modelo": {
+        "asignados": 29,
+        "camiones": 5,
+        "km": 281.96,
+        "km_pedido": 9.72,
+        "costo_estimado": 1063.92,
+        "atrasos_fecha": 0,
+        "rutas": [
+          {
+            "placa": "SIM-1",
+            "vehiculo_id": 1000,
+            "kg": 161.0,
+            "m3": 1.93,
+            "uso_kg": 32.2,
+            "uso_m3": 96.5,
+            "km": 81.32,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00005",
+                "pedido_id": 85,
+                "eta": "2026-11-27 08:16:24",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00024",
+                "pedido_id": 104,
+                "eta": "2026-11-27 09:31:44",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00026",
+                "pedido_id": 106,
+                "eta": "2026-11-27 09:55:16",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00004",
+                "pedido_id": 84,
+                "eta": "2026-11-27 11:06:43",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00014",
+                "pedido_id": 94,
+                "eta": "2026-11-27 11:51:28",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00023",
+                "pedido_id": 103,
+                "eta": "2026-11-27 12:34:58",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          },
+          {
+            "placa": "SIM-2",
+            "vehiculo_id": 1001,
+            "kg": 251.0,
+            "m3": 2.94,
+            "uso_kg": 33.47,
+            "uso_m3": 98.0,
+            "km": 26.56,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00006",
+                "pedido_id": 86,
+                "eta": "2026-11-27 08:08:42",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00003",
+                "pedido_id": 83,
+                "eta": "2026-11-27 08:30:13",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00025",
+                "pedido_id": 105,
+                "eta": "2026-11-27 09:15:14",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00002",
+                "pedido_id": 82,
+                "eta": "2026-11-27 09:36:56",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00028",
+                "pedido_id": 108,
+                "eta": "2026-11-27 10:21:54",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          },
+          {
+            "placa": "SIM-3",
+            "vehiculo_id": 1002,
+            "kg": 176.0,
+            "m3": 1.97,
+            "uso_kg": 35.2,
+            "uso_m3": 98.5,
+            "km": 50.03,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00012",
+                "pedido_id": 92,
+                "eta": "2026-11-27 09:02:44",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00018",
+                "pedido_id": 98,
+                "eta": "2026-11-27 09:24:27",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00007",
+                "pedido_id": 87,
+                "eta": "2026-11-27 09:54:25",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00008",
+                "pedido_id": 88,
+                "eta": "2026-11-27 10:24:20",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          },
+          {
+            "placa": "SIM-4",
+            "vehiculo_id": 1003,
+            "kg": 263.0,
+            "m3": 3.0,
+            "uso_kg": 35.07,
+            "uso_m3": 100.0,
+            "km": 41.67,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00016",
+                "pedido_id": 96,
+                "eta": "2026-11-27 08:32:51",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00021",
+                "pedido_id": 101,
+                "eta": "2026-11-27 09:11:48",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00011",
+                "pedido_id": 91,
+                "eta": "2026-11-27 09:34:03",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00009",
+                "pedido_id": 89,
+                "eta": "2026-11-27 09:56:14",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00017",
+                "pedido_id": 97,
+                "eta": "2026-11-27 10:47:56",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00010",
+                "pedido_id": 90,
+                "eta": "2026-11-27 11:17:54",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          },
+          {
+            "placa": "SIM-5",
+            "vehiculo_id": 1004,
+            "kg": 176.5,
+            "m3": 1.88,
+            "uso_kg": 35.3,
+            "uso_m3": 94.0,
+            "km": 82.38,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00015",
+                "pedido_id": 95,
+                "eta": "2026-11-27 08:51:39",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00022",
+                "pedido_id": 102,
+                "eta": "2026-11-27 09:36:19",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00020",
+                "pedido_id": 100,
+                "eta": "2026-11-27 10:02:11",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00027",
+                "pedido_id": 107,
+                "eta": "2026-11-27 10:52:09",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00013",
+                "pedido_id": 93,
+                "eta": "2026-11-27 11:13:46",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00001",
+                "pedido_id": 81,
+                "eta": "2026-11-27 11:43:23",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00019",
+                "pedido_id": 99,
+                "eta": "2026-11-27 12:43:42",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00030",
+                "pedido_id": 110,
+                "eta": "2026-11-27 13:20:39",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          }
+        ]
+      },
+      "referencia": {
+        "asignados": 29,
+        "camiones": 5,
+        "km": 511.04,
+        "km_pedido": 17.62,
+        "costo_estimado": 1522.07,
+        "atrasos_fecha": 0,
+        "rutas": [
+          {
+            "placa": "SIM-1",
+            "vehiculo_id": 1000,
+            "kg": 176.0,
+            "m3": 2.0,
+            "uso_kg": 35.2,
+            "uso_m3": 100.0,
+            "km": 175.75,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00001",
+                "pedido_id": 81,
+                "eta": "2026-11-27 09:09:42",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00002",
+                "pedido_id": 82,
+                "eta": "2026-11-27 10:11:13",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00003",
+                "pedido_id": 83,
+                "eta": "2026-11-27 10:55:58",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00004",
+                "pedido_id": 84,
+                "eta": "2026-11-27 12:18:40",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00005",
+                "pedido_id": 85,
+                "eta": "2026-11-27 13:41:23",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00010",
+                "pedido_id": 90,
+                "eta": "2026-11-27 14:06:26",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00012",
+                "pedido_id": 92,
+                "eta": "2026-11-27 15:22:39",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00023",
+                "pedido_id": 103,
+                "eta": "2026-11-27 16:32:42",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          },
+          {
+            "placa": "SIM-2",
+            "vehiculo_id": 1001,
+            "kg": 260.5,
+            "m3": 2.98,
+            "uso_kg": 34.73,
+            "uso_m3": 99.33,
+            "km": 123.69,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00006",
+                "pedido_id": 86,
+                "eta": "2026-11-27 08:08:42",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00007",
+                "pedido_id": 87,
+                "eta": "2026-11-27 09:15:55",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00008",
+                "pedido_id": 88,
+                "eta": "2026-11-27 09:45:49",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00009",
+                "pedido_id": 89,
+                "eta": "2026-11-27 10:37:11",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00015",
+                "pedido_id": 95,
+                "eta": "2026-11-27 11:31:25",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00017",
+                "pedido_id": 97,
+                "eta": "2026-11-27 12:29:37",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00019",
+                "pedido_id": 99,
+                "eta": "2026-11-27 13:13:47",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00027",
+                "pedido_id": 107,
+                "eta": "2026-11-27 14:11:40",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00030",
+                "pedido_id": 110,
+                "eta": "2026-11-27 15:12:42",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          },
+          {
+            "placa": "SIM-3",
+            "vehiculo_id": 1002,
+            "kg": 171.0,
+            "m3": 1.95,
+            "uso_kg": 34.2,
+            "uso_m3": 97.5,
+            "km": 57.33,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00011",
+                "pedido_id": 91,
+                "eta": "2026-11-27 08:47:35",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00013",
+                "pedido_id": 93,
+                "eta": "2026-11-27 09:32:36",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00014",
+                "pedido_id": 94,
+                "eta": "2026-11-27 10:15:27",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          },
+          {
+            "placa": "SIM-4",
+            "vehiculo_id": 1003,
+            "kg": 270.0,
+            "m3": 2.96,
+            "uso_kg": 36.0,
+            "uso_m3": 98.67,
+            "km": 97.45,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00016",
+                "pedido_id": 96,
+                "eta": "2026-11-27 08:32:51",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00018",
+                "pedido_id": 98,
+                "eta": "2026-11-27 09:47:44",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00020",
+                "pedido_id": 100,
+                "eta": "2026-11-27 10:32:24",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00021",
+                "pedido_id": 101,
+                "eta": "2026-11-27 11:10:32",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00022",
+                "pedido_id": 102,
+                "eta": "2026-11-27 11:54:31",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00026",
+                "pedido_id": 106,
+                "eta": "2026-11-27 12:36:13",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          },
+          {
+            "placa": "SIM-5",
+            "vehiculo_id": 1004,
+            "kg": 150.0,
+            "m3": 1.83,
+            "uso_kg": 30.0,
+            "uso_m3": 91.5,
+            "km": 56.81,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00024",
+                "pedido_id": 104,
+                "eta": "2026-11-27 09:09:34",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00025",
+                "pedido_id": 105,
+                "eta": "2026-11-27 10:11:29",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00028",
+                "pedido_id": 108,
+                "eta": "2026-11-27 11:00:08",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          }
+        ]
+      },
+      "fifo_rutas": {
+        "asignados": 29,
+        "camiones": 5,
+        "km": 339.37,
+        "km_pedido": 11.7,
+        "costo_estimado": 1178.73,
+        "atrasos_fecha": 0,
+        "rutas": [
+          {
+            "placa": "SIM-1",
+            "vehiculo_id": 1000,
+            "kg": 176.0,
+            "m3": 2.0,
+            "uso_kg": 35.2,
+            "uso_m3": 100.0,
+            "km": 83.79,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00023",
+                "pedido_id": 103,
+                "eta": "2026-11-27 08:31:57",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00002",
+                "pedido_id": 82,
+                "eta": "2026-11-27 09:04:49",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00001",
+                "pedido_id": 81,
+                "eta": "2026-11-27 10:06:20",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00004",
+                "pedido_id": 84,
+                "eta": "2026-11-27 10:29:43",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00012",
+                "pedido_id": 92,
+                "eta": "2026-11-27 11:41:09",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00005",
+                "pedido_id": 85,
+                "eta": "2026-11-27 12:52:35",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00003",
+                "pedido_id": 83,
+                "eta": "2026-11-27 13:14:11",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00010",
+                "pedido_id": 90,
+                "eta": "2026-11-27 13:37:15",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          },
+          {
+            "placa": "SIM-2",
+            "vehiculo_id": 1001,
+            "kg": 260.5,
+            "m3": 2.98,
+            "uso_kg": 34.73,
+            "uso_m3": 99.33,
+            "km": 76.66,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00030",
+                "pedido_id": 110,
+                "eta": "2026-11-27 08:32:00",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00019",
+                "pedido_id": 99,
+                "eta": "2026-11-27 09:08:43",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00009",
+                "pedido_id": 89,
+                "eta": "2026-11-27 09:42:05",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00027",
+                "pedido_id": 107,
+                "eta": "2026-11-27 10:27:39",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00007",
+                "pedido_id": 87,
+                "eta": "2026-11-27 11:37:28",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00015",
+                "pedido_id": 95,
+                "eta": "2026-11-27 12:07:26",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00008",
+                "pedido_id": 88,
+                "eta": "2026-11-27 12:29:03",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00017",
+                "pedido_id": 97,
+                "eta": "2026-11-27 13:25:43",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00006",
+                "pedido_id": 86,
+                "eta": "2026-11-27 13:48:03",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          },
+          {
+            "placa": "SIM-3",
+            "vehiculo_id": 1002,
+            "kg": 171.0,
+            "m3": 1.95,
+            "uso_kg": 34.2,
+            "uso_m3": 97.5,
+            "km": 57.33,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00013",
+                "pedido_id": 93,
+                "eta": "2026-11-27 09:09:42",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00014",
+                "pedido_id": 94,
+                "eta": "2026-11-27 09:52:34",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00011",
+                "pedido_id": 91,
+                "eta": "2026-11-27 10:15:46",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          },
+          {
+            "placa": "SIM-4",
+            "vehiculo_id": 1003,
+            "kg": 270.0,
+            "m3": 2.96,
+            "uso_kg": 36.0,
+            "uso_m3": 98.67,
+            "km": 64.78,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00018",
+                "pedido_id": 98,
+                "eta": "2026-11-27 09:02:51",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00026",
+                "pedido_id": 106,
+                "eta": "2026-11-27 09:26:40",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00022",
+                "pedido_id": 102,
+                "eta": "2026-11-27 10:07:44",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00020",
+                "pedido_id": 100,
+                "eta": "2026-11-27 10:33:35",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00021",
+                "pedido_id": 101,
+                "eta": "2026-11-27 11:11:42",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00016",
+                "pedido_id": 96,
+                "eta": "2026-11-27 11:50:38",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          },
+          {
+            "placa": "SIM-5",
+            "vehiculo_id": 1004,
+            "kg": 150.0,
+            "m3": 1.83,
+            "uso_kg": 30.0,
+            "uso_m3": 91.5,
+            "km": 56.81,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00028",
+                "pedido_id": 108,
+                "eta": "2026-11-27 08:08:31",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00025",
+                "pedido_id": 105,
+                "eta": "2026-11-27 08:57:06",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00024",
+                "pedido_id": 104,
+                "eta": "2026-11-27 09:59:01",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          }
+        ]
+      },
+      "total": 30,
+      "no_asignados": [
+        "L10-DUMMY-P00029"
+      ],
+      "solver": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "optimalidad_asignacion": true,
+      "brecha": 1.545781185600672e-06,
+      "supuestos": "Costo ilustrativo S/100 por vehículo + S/2/km; MILP usa proxy radial, no óptimo global de rutas. ETA encadenado con 13 min de servicio; sin tráfico vial real ni ventanas horarias.",
+      "salida": "2026-11-27 08:00:00",
+      "trafico": "MODERADO",
+      "recomendacion_id": 9
+    },
+    "insuficiente": {
+      "modelo": {
+        "asignados": 19,
+        "camiones": 2,
+        "km": 144.98,
+        "km_pedido": 7.63,
+        "costo_estimado": 489.97,
+        "atrasos_fecha": 0,
+        "rutas": [
+          {
+            "placa": "SIM-1",
+            "vehiculo_id": 1000,
+            "kg": 162.5,
+            "m3": 1.92,
+            "uso_kg": 32.5,
+            "uso_m3": 96.0,
+            "km": 90.9,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00030",
+                "pedido_id": 110,
+                "eta": "2026-11-27 08:32:00",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00023",
+                "pedido_id": 103,
+                "eta": "2026-11-27 08:54:40",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00002",
+                "pedido_id": 82,
+                "eta": "2026-11-27 09:27:33",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00019",
+                "pedido_id": 99,
+                "eta": "2026-11-27 09:49:15",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00014",
+                "pedido_id": 94,
+                "eta": "2026-11-27 10:28:03",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00001",
+                "pedido_id": 81,
+                "eta": "2026-11-27 11:12:02",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00027",
+                "pedido_id": 107,
+                "eta": "2026-11-27 11:41:58",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00020",
+                "pedido_id": 100,
+                "eta": "2026-11-27 12:32:08",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00012",
+                "pedido_id": 92,
+                "eta": "2026-11-27 13:16:21",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00026",
+                "pedido_id": 106,
+                "eta": "2026-11-27 13:39:25",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00024",
+                "pedido_id": 104,
+                "eta": "2026-11-27 14:02:39",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00015",
+                "pedido_id": 95,
+                "eta": "2026-11-27 14:42:30",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          },
+          {
+            "placa": "SIM-2",
+            "vehiculo_id": 1001,
+            "kg": 226.0,
+            "m3": 2.71,
+            "uso_kg": 30.13,
+            "uso_m3": 90.33,
+            "km": 54.08,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00006",
+                "pedido_id": 86,
+                "eta": "2026-11-27 08:08:42",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00017",
+                "pedido_id": 97,
+                "eta": "2026-11-27 08:30:53",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00016",
+                "pedido_id": 96,
+                "eta": "2026-11-27 09:15:34",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00008",
+                "pedido_id": 88,
+                "eta": "2026-11-27 10:22:34",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00005",
+                "pedido_id": 85,
+                "eta": "2026-11-27 11:19:13",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00010",
+                "pedido_id": 90,
+                "eta": "2026-11-27 11:44:21",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00028",
+                "pedido_id": 108,
+                "eta": "2026-11-27 12:07:23",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          }
+        ]
+      },
+      "referencia": {
+        "asignados": 17,
+        "camiones": 2,
+        "km": 299.44,
+        "km_pedido": 17.61,
+        "costo_estimado": 798.89,
+        "atrasos_fecha": 0,
+        "rutas": [
+          {
+            "placa": "SIM-1",
+            "vehiculo_id": 1000,
+            "kg": 176.0,
+            "m3": 2.0,
+            "uso_kg": 35.2,
+            "uso_m3": 100.0,
+            "km": 175.75,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00001",
+                "pedido_id": 81,
+                "eta": "2026-11-27 09:09:42",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00002",
+                "pedido_id": 82,
+                "eta": "2026-11-27 10:11:13",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00003",
+                "pedido_id": 83,
+                "eta": "2026-11-27 10:55:58",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00004",
+                "pedido_id": 84,
+                "eta": "2026-11-27 12:18:40",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00005",
+                "pedido_id": 85,
+                "eta": "2026-11-27 13:41:23",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00010",
+                "pedido_id": 90,
+                "eta": "2026-11-27 14:06:26",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00012",
+                "pedido_id": 92,
+                "eta": "2026-11-27 15:22:39",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00023",
+                "pedido_id": 103,
+                "eta": "2026-11-27 16:32:42",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          },
+          {
+            "placa": "SIM-2",
+            "vehiculo_id": 1001,
+            "kg": 260.5,
+            "m3": 2.98,
+            "uso_kg": 34.73,
+            "uso_m3": 99.33,
+            "km": 123.69,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00006",
+                "pedido_id": 86,
+                "eta": "2026-11-27 08:08:42",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00007",
+                "pedido_id": 87,
+                "eta": "2026-11-27 09:15:55",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00008",
+                "pedido_id": 88,
+                "eta": "2026-11-27 09:45:49",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00009",
+                "pedido_id": 89,
+                "eta": "2026-11-27 10:37:11",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00015",
+                "pedido_id": 95,
+                "eta": "2026-11-27 11:31:25",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00017",
+                "pedido_id": 97,
+                "eta": "2026-11-27 12:29:37",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00019",
+                "pedido_id": 99,
+                "eta": "2026-11-27 13:13:47",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00027",
+                "pedido_id": 107,
+                "eta": "2026-11-27 14:11:40",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00030",
+                "pedido_id": 110,
+                "eta": "2026-11-27 15:12:42",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          }
+        ]
+      },
+      "fifo_rutas": {
+        "asignados": 17,
+        "camiones": 2,
+        "km": 160.44,
+        "km_pedido": 9.44,
+        "costo_estimado": 520.89,
+        "atrasos_fecha": 0,
+        "rutas": [
+          {
+            "placa": "SIM-1",
+            "vehiculo_id": 1000,
+            "kg": 176.0,
+            "m3": 2.0,
+            "uso_kg": 35.2,
+            "uso_m3": 100.0,
+            "km": 83.79,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00023",
+                "pedido_id": 103,
+                "eta": "2026-11-27 08:31:57",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00002",
+                "pedido_id": 82,
+                "eta": "2026-11-27 09:04:49",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00001",
+                "pedido_id": 81,
+                "eta": "2026-11-27 10:06:20",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00004",
+                "pedido_id": 84,
+                "eta": "2026-11-27 10:29:43",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00012",
+                "pedido_id": 92,
+                "eta": "2026-11-27 11:41:09",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00005",
+                "pedido_id": 85,
+                "eta": "2026-11-27 12:52:35",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00003",
+                "pedido_id": 83,
+                "eta": "2026-11-27 13:14:11",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00010",
+                "pedido_id": 90,
+                "eta": "2026-11-27 13:37:15",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          },
+          {
+            "placa": "SIM-2",
+            "vehiculo_id": 1001,
+            "kg": 260.5,
+            "m3": 2.98,
+            "uso_kg": 34.73,
+            "uso_m3": 99.33,
+            "km": 76.66,
+            "paradas": [
+              {
+                "pedido": "L10-DUMMY-P00030",
+                "pedido_id": 110,
+                "eta": "2026-11-27 08:32:00",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00019",
+                "pedido_id": 99,
+                "eta": "2026-11-27 09:08:43",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00009",
+                "pedido_id": 89,
+                "eta": "2026-11-27 09:42:05",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00027",
+                "pedido_id": 107,
+                "eta": "2026-11-27 10:27:39",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00007",
+                "pedido_id": 87,
+                "eta": "2026-11-27 11:37:28",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00015",
+                "pedido_id": 95,
+                "eta": "2026-11-27 12:07:26",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00008",
+                "pedido_id": 88,
+                "eta": "2026-11-27 12:29:03",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00017",
+                "pedido_id": 97,
+                "eta": "2026-11-27 13:25:43",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              },
+              {
+                "pedido": "L10-DUMMY-P00006",
+                "pedido_id": 86,
+                "eta": "2026-11-27 13:48:03",
+                "promesa": "2026-11-27",
+                "atraso_fecha": false
+              }
+            ]
+          }
+        ]
+      },
+      "total": 30,
+      "no_asignados": [
+        "L10-DUMMY-P00003",
+        "L10-DUMMY-P00004",
+        "L10-DUMMY-P00007",
+        "L10-DUMMY-P00009",
+        "L10-DUMMY-P00011",
+        "L10-DUMMY-P00013",
+        "L10-DUMMY-P00018",
+        "L10-DUMMY-P00021",
+        "L10-DUMMY-P00022",
+        "L10-DUMMY-P00025",
+        "L10-DUMMY-P00029"
+      ],
+      "solver": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "optimalidad_asignacion": true,
+      "brecha": 3.4409653888143276e-07,
+      "supuestos": "Costo ilustrativo S/100 por vehículo + S/2/km; MILP usa proxy radial, no óptimo global de rutas. ETA encadenado con 13 min de servicio; sin tráfico vial real ni ventanas horarias.",
+      "salida": "2026-11-27 08:00:00",
+      "trafico": "MODERADO",
+      "recomendacion_id": 10
+    }
+  }
+}

@@ -1,0 +1,446 @@
+{
+  "evaluacion": {
+    "origen": "DUMMY 2023–noviembre 2026 · semilla 1092026",
+    "corte": "Entrenamiento 2023–2024; prueba 2025 (sin mezcla aleatoria)",
+    "packing": {
+      "n_train": 774,
+      "n_test": 387,
+      "positivos_test": 76,
+      "modelo": {
+        "accuracy": 0.6537,
+        "precision": 0.3187,
+        "recall": 0.6711,
+        "f1": 0.4322,
+        "auc": 0.7149,
+        "matriz": [
+          [
+            202,
+            109
+          ],
+          [
+            25,
+            51
+          ]
+        ]
+      },
+      "referencia": {
+        "accuracy": 0.8036,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "auc": 0.5,
+        "matriz": [
+          [
+            311,
+            0
+          ],
+          [
+            76,
+            0
+          ]
+        ]
+      },
+      "umbral": 0.5
+    },
+    "eta": {
+      "n_train": 774,
+      "n_test": 387,
+      "modelo": {
+        "mae": 4.526,
+        "rmse": 7.172,
+        "dentro_10": 0.938
+      },
+      "referencia": {
+        "mae": 15.087,
+        "rmse": 24.328,
+        "dentro_10": 0.553
+      }
+    },
+    "ruteo": {
+      "rutas": 199,
+      "base_km": 23643.46,
+      "opt_km": 14379.65,
+      "ahorro_pct": 39.18,
+      "violaciones": 0
+    },
+    "trimestres": [
+      {
+        "periodo": "2023-T1",
+        "pedidos": 84,
+        "incidencias": 13,
+        "rutas": 12,
+        "base_km": 1523.25,
+        "opt_km": 903.63,
+        "ahorro_pct": 40.68,
+        "packing_f1": null,
+        "eta_mae": null,
+        "eta_base_mae": null
+      },
+      {
+        "periodo": "2023-T2",
+        "pedidos": 84,
+        "incidencias": 14,
+        "rutas": 12,
+        "base_km": 1275.15,
+        "opt_km": 812.15,
+        "ahorro_pct": 36.31,
+        "packing_f1": null,
+        "eta_mae": null,
+        "eta_base_mae": null
+      },
+      {
+        "periodo": "2023-T3",
+        "pedidos": 101,
+        "incidencias": 14,
+        "rutas": 13,
+        "base_km": 1465.65,
+        "opt_km": 953.07,
+        "ahorro_pct": 34.97,
+        "packing_f1": null,
+        "eta_mae": null,
+        "eta_base_mae": null
+      },
+      {
+        "periodo": "2023-T4",
+        "pedidos": 118,
+        "incidencias": 36,
+        "rutas": 14,
+        "base_km": 1812.05,
+        "opt_km": 1030.72,
+        "ahorro_pct": 43.12,
+        "packing_f1": null,
+        "eta_mae": null,
+        "eta_base_mae": null
+      },
+      {
+        "periodo": "2024-T1",
+        "pedidos": 84,
+        "incidencias": 15,
+        "rutas": 12,
+        "base_km": 1233.63,
+        "opt_km": 840.91,
+        "ahorro_pct": 31.83,
+        "packing_f1": null,
+        "eta_mae": null,
+        "eta_base_mae": null
+      },
+      {
+        "periodo": "2024-T2",
+        "pedidos": 84,
+        "incidencias": 13,
+        "rutas": 12,
+        "base_km": 1475.96,
+        "opt_km": 861.49,
+        "ahorro_pct": 41.63,
+        "packing_f1": null,
+        "eta_mae": null,
+        "eta_base_mae": null
+      },
+      {
+        "periodo": "2024-T3",
+        "pedidos": 101,
+        "incidencias": 19,
+        "rutas": 13,
+        "base_km": 1569.35,
+        "opt_km": 985.9,
+        "ahorro_pct": 37.18,
+        "packing_f1": null,
+        "eta_mae": null,
+        "eta_base_mae": null
+      },
+      {
+        "periodo": "2024-T4",
+        "pedidos": 118,
+        "incidencias": 27,
+        "rutas": 14,
+        "base_km": 1796.3,
+        "opt_km": 1034.6,
+        "ahorro_pct": 42.4,
+        "packing_f1": null,
+        "eta_mae": null,
+        "eta_base_mae": null
+      },
+      {
+        "periodo": "2025-T1",
+        "pedidos": 84,
+        "incidencias": 9,
+        "rutas": 12,
+        "base_km": 1497.5,
+        "opt_km": 859.9,
+        "ahorro_pct": 42.58,
+        "packing_f1": 0.3226,
+        "eta_mae": 3.861,
+        "eta_base_mae": 10.907
+      },
+      {
+        "periodo": "2025-T2",
+        "pedidos": 84,
+        "incidencias": 17,
+        "rutas": 12,
+        "base_km": 1481.4,
+        "opt_km": 884.51,
+        "ahorro_pct": 40.29,
+        "packing_f1": 0.4651,
+        "eta_mae": 4.86,
+        "eta_base_mae": 15.014
+      },
+      {
+        "periodo": "2025-T3",
+        "pedidos": 101,
+        "incidencias": 17,
+        "rutas": 13,
+        "base_km": 1436.13,
+        "opt_km": 897.56,
+        "ahorro_pct": 37.5,
+        "packing_f1": 0.375,
+        "eta_mae": 4.047,
+        "eta_base_mae": 12.865
+      },
+      {
+        "periodo": "2025-T4",
+        "pedidos": 118,
+        "incidencias": 33,
+        "rutas": 14,
+        "base_km": 1988.52,
+        "opt_km": 1080.18,
+        "ahorro_pct": 45.68,
+        "packing_f1": 0.4737,
+        "eta_mae": 5.174,
+        "eta_base_mae": 20.016
+      },
+      {
+        "periodo": "2026-T1",
+        "pedidos": 84,
+        "incidencias": 12,
+        "rutas": 12,
+        "base_km": 1226.73,
+        "opt_km": 842.41,
+        "ahorro_pct": 31.33,
+        "packing_f1": null,
+        "eta_mae": null,
+        "eta_base_mae": null
+      },
+      {
+        "periodo": "2026-T2",
+        "pedidos": 84,
+        "incidencias": 16,
+        "rutas": 12,
+        "base_km": 1340.54,
+        "opt_km": 830.41,
+        "ahorro_pct": 38.05,
+        "packing_f1": null,
+        "eta_mae": null,
+        "eta_base_mae": null
+      },
+      {
+        "periodo": "2026-T3",
+        "pedidos": 101,
+        "incidencias": 23,
+        "rutas": 13,
+        "base_km": 1580.43,
+        "opt_km": 936.62,
+        "ahorro_pct": 40.74,
+        "packing_f1": null,
+        "eta_mae": null,
+        "eta_base_mae": null
+      },
+      {
+        "periodo": "2026-T4",
+        "pedidos": 73,
+        "incidencias": 12,
+        "rutas": 9,
+        "base_km": 940.88,
+        "opt_km": 625.57,
+        "ahorro_pct": 33.51,
+        "packing_f1": null,
+        "eta_mae": null,
+        "eta_base_mae": null
+      }
+    ],
+    "ejecucion_id": "68f57ffb-3b98-43f9-8d01-1f87a76094f5",
+    "fecha_hora": "2026-11-27 20:49:22-05:00"
+  },
+  "validacion_periodos": [
+    [
+      "2023-T1",
+      90,
+      12,
+      966,
+      90
+    ],
+    [
+      "2023-T2",
+      85,
+      12,
+      962,
+      85
+    ],
+    [
+      "2023-T3",
+      99,
+      13,
+      1145,
+      99
+    ],
+    [
+      "2023-T4",
+      116,
+      14,
+      1350,
+      116
+    ],
+    [
+      "2024-T1",
+      86,
+      12,
+      963,
+      86
+    ],
+    [
+      "2024-T2",
+      86,
+      12,
+      961,
+      86
+    ],
+    [
+      "2024-T3",
+      101,
+      13,
+      1151,
+      101
+    ],
+    [
+      "2024-T4",
+      118,
+      14,
+      1349,
+      118
+    ],
+    [
+      "2025-T1",
+      83,
+      12,
+      951,
+      83
+    ],
+    [
+      "2025-T2",
+      85,
+      12,
+      965,
+      85
+    ],
+    [
+      "2025-T3",
+      101,
+      13,
+      1150,
+      101
+    ],
+    [
+      "2025-T4",
+      117,
+      14,
+      1353,
+      117
+    ],
+    [
+      "2026-T1",
+      81,
+      12,
+      951,
+      81
+    ],
+    [
+      "2026-T2",
+      90,
+      12,
+      971,
+      90
+    ],
+    [
+      "2026-T3",
+      97,
+      13,
+      1148,
+      97
+    ],
+    [
+      "2026-T4",
+      148,
+      22,
+      1293,
+      158
+    ]
+  ],
+  "persistencia": {
+    "cohorte": [
+      {
+        "anio": "2023",
+        "pedidos": 387,
+        "rutas": 51
+      },
+      {
+        "anio": "2024",
+        "pedidos": 387,
+        "rutas": 51
+      },
+      {
+        "anio": "2025",
+        "pedidos": 387,
+        "rutas": 51
+      },
+      {
+        "anio": "2026",
+        "pedidos": 342,
+        "rutas": 46
+      }
+    ],
+    "ejecuciones": 3,
+    "recomendaciones": 3,
+    "por_herramienta": [
+      {
+        "herramienta": "eta",
+        "n": 1
+      },
+      {
+        "herramienta": "packing",
+        "n": 1
+      },
+      {
+        "herramienta": "ruteo",
+        "n": 1
+      }
+    ]
+  },
+  "recomendaciones": [
+    {
+      "recomendacion_id": 3,
+      "ejecucion_id": "68f57ffb-3b98-43f9-8d01-1f87a76094f5",
+      "fecha_hora": "2026-11-27 20:49:22-05:00",
+      "herramienta": "ruteo",
+      "referencia": "212",
+      "entrada_json": "{\"ruta_id\": 212}",
+      "resultado_json": "{\"ruta_id\": 212, \"codigo\": \"L10-DUMMY-R0199\", \"estado\": \"FINALIZADA\", \"paradas\": 9, \"peso_kg\": 327.0, \"capacidad_kg\": 1000.0, \"volumen_m3\": 3.76, \"capacidad_m3\": 14.0, \"factible\": true, \"base_km\": 137.6689, \"opt_km\": 76.6294, \"ahorro_pct\": 44.34, \"orden_actual\": [\"L10-DUMMY-P01495\", \"L10-DUMMY-P01496\", \"L10-DUMMY-P01497\", \"L10-DUMMY-P01498\", \"L10-DUMMY-P01499\", \"L10-DUMMY-P01500\", \"L10-DUMMY-P01501\", \"L10-DUMMY-P01502\", \"L10-DUMMY-P01503\"], \"orden_recomendado\": [\"L10-DUMMY-P01502\", \"L10-DUMMY-P01497\", \"L10-DUMMY-P01503\", \"L10-DUMMY-P01498\", \"L10-DUMMY-P01496\", \"L10-DUMMY-P01499\", \"L10-DUMMY-P01501\", \"L10-DUMMY-P01500\", \"L10-DUMMY-P01495\"], \"recomendacion\": \"Secuencia candidata para revisar; no modifica ruta ni cita. Distancia aproximada, sin ventanas horarias ni tráfico vial real.\"}"
+    },
+    {
+      "recomendacion_id": 2,
+      "ejecucion_id": "ee331e89-6fd1-45b8-81ac-7c6d82048979",
+      "fecha_hora": "2026-11-27 20:49:16-05:00",
+      "herramienta": "eta",
+      "referencia": "44",
+      "entrada_json": "{\"pedido_id\": 44, \"codigo_pedido\": \"RP-46044\", \"dest_lat\": -12.070303, \"dest_lon\": -77.091436, \"latitud\": -12.087868, \"longitud\": -77.064151, \"velocidad_kmh\": 20.0, \"fecha_calculo\": \"2026-10-24 14:05:00\", \"trafico\": \"MODERADO\"}",
+      "resultado_json": "{\"pedido\": \"RP-46044\", \"fecha_gps\": \"2026-10-24 14:05:00\", \"eta\": \"2026-10-24 14:25:39\", \"minutos\": 20.66, \"referencia_min\": 15.25, \"diferencia_min\": 5.42, \"recomendacion\": \"Mantener seguimiento; estimación orientativa.\"}"
+    },
+    {
+      "recomendacion_id": 1,
+      "ejecucion_id": "ee331e89-6fd1-45b8-81ac-7c6d82048979",
+      "fecha_hora": "2026-11-27 20:49:16-05:00",
+      "herramienta": "packing",
+      "referencia": "1",
+      "entrada_json": "{\"unidad_id\": 1, \"codigo_pedido\": \"RP-46001\", \"categoria\": \"Secadora\", \"peso_kg\": 49.0, \"volumen_m3\": 0.63, \"fecha_hora\": \"2026-11-01 09:00:00\"}",
+      "resultado_json": "{\"pedido\": \"RP-46001\", \"riesgo_pct\": 62.7, \"prioridad\": \"ALTA\", \"recomendacion\": \"Priorizar verificación visual / lector antes de sellar.\"}"
+    }
+  ]
+}

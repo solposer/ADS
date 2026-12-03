@@ -1,0 +1,371 @@
+{
+  "n": 36,
+  "accuracy": 0.6111111111111112,
+  "field_accuracy": 0.8402777777777778,
+  "false_accept": 0,
+  "false_reject": 14,
+  "casos": [
+    {
+      "archivo": "00_limpia.png",
+      "unidad": 1,
+      "condicion": "limpia",
+      "verdad": "COINCIDE",
+      "decision": "VALIDACION_MANUAL",
+      "campos_correctos": 3,
+      "campos": 4
+    },
+    {
+      "archivo": "00_alterada.png",
+      "unidad": 1,
+      "condicion": "alterada",
+      "verdad": "VALIDACION_MANUAL",
+      "decision": "VALIDACION_MANUAL",
+      "campos_correctos": 3,
+      "campos": 4
+    },
+    {
+      "archivo": "00_degradada.png",
+      "unidad": 1,
+      "condicion": "degradada",
+      "verdad": "COINCIDE",
+      "decision": "VALIDACION_MANUAL",
+      "campos_correctos": 2,
+      "campos": 4
+    },
+    {
+      "archivo": "01_limpia.png",
+      "unidad": 2,
+      "condicion": "limpia",
+      "verdad": "COINCIDE",
+      "decision": "VALIDACION_MANUAL",
+      "campos_correctos": 3,
+      "campos": 4
+    },
+    {
+      "archivo": "01_alterada.png",
+      "unidad": 2,
+      "condicion": "alterada",
+      "verdad": "VALIDACION_MANUAL",
+      "decision": "VALIDACION_MANUAL",
+      "campos_correctos": 4,
+      "campos": 4
+    },
+    {
+      "archivo": "01_degradada.png",
+      "unidad": 2,
+      "condicion": "degradada",
+      "verdad": "COINCIDE",
+      "decision": "VALIDACION_MANUAL",
+      "campos_correctos": 3,
+      "campos": 4
+    },
+    {
+      "archivo": "02_limpia.png",
+      "unidad": 3,
+      "condicion": "limpia",
+      "verdad": "COINCIDE",
+      "decision": "COINCIDE",
+      "campos_correctos": 4,
+      "campos": 4
+    },
+    {
+      "archivo": "02_alterada.png",
+      "unidad": 3,
+      "condicion": "alterada",
+      "verdad": "VALIDACION_MANUAL",
+      "decision": "VALIDACION_MANUAL",
+      "campos_correctos": 4,
+      "campos": 4
+    },
+    {
+      "archivo": "02_degradada.png",
+      "unidad": 3,
+      "condicion": "degradada",
+      "verdad": "COINCIDE",
+      "decision": "VALIDACION_MANUAL",
+      "campos_correctos": 3,
+      "campos": 4
+    },
+    {
+      "archivo": "03_limpia.png",
+      "unidad": 4,
+      "condicion": "limpia",
+      "verdad": "COINCIDE",
+      "decision": "COINCIDE",
+      "campos_correctos": 4,
+      "campos": 4
+    },
+    {
+      "archivo": "03_alterada.png",
+      "unidad": 4,
+      "condicion": "alterada",
+      "verdad": "VALIDACION_MANUAL",
+      "decision": "VALIDACION_MANUAL",
+      "campos_correctos": 4,
+      "campos": 4
+    },
+    {
+      "archivo": "03_degradada.png",
+      "unidad": 4,
+      "condicion": "degradada",
+      "verdad": "COINCIDE",
+      "decision": "COINCIDE",
+      "campos_correctos": 4,
+      "campos": 4
+    },
+    {
+      "archivo": "04_limpia.png",
+      "unidad": 5,
+      "condicion": "limpia",
+      "verdad": "COINCIDE",
+      "decision": "VALIDACION_MANUAL",
+      "campos_correctos": 3,
+      "campos": 4
+    },
+    {
+      "archivo": "04_alterada.png",
+      "unidad": 5,
+      "condicion": "alterada",
+      "verdad": "VALIDACION_MANUAL",
+      "decision": "VALIDACION_MANUAL",
+      "campos_correctos": 4,
+      "campos": 4
+    },
+    {
+      "archivo": "04_degradada.png",
+      "unidad": 5,
+      "condicion": "degradada",
+      "verdad": "COINCIDE",
+      "decision": "VALIDACION_MANUAL",
+      "campos_correctos": 3,
+      "campos": 4
+    },
+    {
+      "archivo": "05_limpia.png",
+      "unidad": 6,
+      "condicion": "limpia",
+      "verdad": "COINCIDE",
+      "decision": "COINCIDE",
+      "campos_correctos": 4,
+      "campos": 4
+    },
+    {
+      "archivo": "05_alterada.png",
+      "unidad": 6,
+      "condicion": "alterada",
+      "verdad": "VALIDACION_MANUAL",
+      "decision": "VALIDACION_MANUAL",
+      "campos_correctos": 4,
+      "campos": 4
+    },
+    {
+      "archivo": "05_degradada.png",
+      "unidad": 6,
+      "condicion": "degradada",
+      "verdad": "COINCIDE",
+      "decision": "COINCIDE",
+      "campos_correctos": 4,
+      "campos": 4
+    },
+    {
+      "archivo": "06_limpia.png",
+      "unidad": 7,
+      "condicion": "limpia",
+      "verdad": "COINCIDE",
+      "decision": "COINCIDE",
+      "campos_correctos": 4,
+      "campos": 4
+    },
+    {
+      "archivo": "06_alterada.png",
+      "unidad": 7,
+      "condicion": "alterada",
+      "verdad": "VALIDACION_MANUAL",
+      "decision": "VALIDACION_MANUAL",
+      "campos_correctos": 4,
+      "campos": 4
+    },
+    {
+      "archivo": "06_degradada.png",
+      "unidad": 7,
+      "condicion": "degradada",
+      "verdad": "COINCIDE",
+      "decision": "VALIDACION_MANUAL",
+      "campos_correctos": 3,
+      "campos": 4
+    },
+    {
+      "archivo": "07_limpia.png",
+      "unidad": 8,
+      "condicion": "limpia",
+      "verdad": "COINCIDE",
+      "decision": "VALIDACION_MANUAL",
+      "campos_correctos": 2,
+      "campos": 4
+    },
+    {
+      "archivo": "07_alterada.png",
+      "unidad": 8,
+      "condicion": "alterada",
+      "verdad": "VALIDACION_MANUAL",
+      "decision": "VALIDACION_MANUAL",
+      "campos_correctos": 3,
+      "campos": 4
+    },
+    {
+      "archivo": "07_degradada.png",
+      "unidad": 8,
+      "condicion": "degradada",
+      "verdad": "COINCIDE",
+      "decision": "VALIDACION_MANUAL",
+      "campos_correctos": 2,
+      "campos": 4
+    },
+    {
+      "archivo": "08_limpia.png",
+      "unidad": 9,
+      "condicion": "limpia",
+      "verdad": "COINCIDE",
+      "decision": "COINCIDE",
+      "campos_correctos": 4,
+      "campos": 4
+    },
+    {
+      "archivo": "08_alterada.png",
+      "unidad": 9,
+      "condicion": "alterada",
+      "verdad": "VALIDACION_MANUAL",
+      "decision": "VALIDACION_MANUAL",
+      "campos_correctos": 4,
+      "campos": 4
+    },
+    {
+      "archivo": "08_degradada.png",
+      "unidad": 9,
+      "condicion": "degradada",
+      "verdad": "COINCIDE",
+      "decision": "COINCIDE",
+      "campos_correctos": 4,
+      "campos": 4
+    },
+    {
+      "archivo": "09_limpia.png",
+      "unidad": 10,
+      "condicion": "limpia",
+      "verdad": "COINCIDE",
+      "decision": "COINCIDE",
+      "campos_correctos": 4,
+      "campos": 4
+    },
+    {
+      "archivo": "09_alterada.png",
+      "unidad": 10,
+      "condicion": "alterada",
+      "verdad": "VALIDACION_MANUAL",
+      "decision": "VALIDACION_MANUAL",
+      "campos_correctos": 4,
+      "campos": 4
+    },
+    {
+      "archivo": "09_degradada.png",
+      "unidad": 10,
+      "condicion": "degradada",
+      "verdad": "COINCIDE",
+      "decision": "VALIDACION_MANUAL",
+      "campos_correctos": 2,
+      "campos": 4
+    },
+    {
+      "archivo": "10_limpia.png",
+      "unidad": 11,
+      "condicion": "limpia",
+      "verdad": "COINCIDE",
+      "decision": "COINCIDE",
+      "campos_correctos": 4,
+      "campos": 4
+    },
+    {
+      "archivo": "10_alterada.png",
+      "unidad": 11,
+      "condicion": "alterada",
+      "verdad": "VALIDACION_MANUAL",
+      "decision": "VALIDACION_MANUAL",
+      "campos_correctos": 4,
+      "campos": 4
+    },
+    {
+      "archivo": "10_degradada.png",
+      "unidad": 11,
+      "condicion": "degradada",
+      "verdad": "COINCIDE",
+      "decision": "VALIDACION_MANUAL",
+      "campos_correctos": 1,
+      "campos": 4
+    },
+    {
+      "archivo": "11_limpia.png",
+      "unidad": 12,
+      "condicion": "limpia",
+      "verdad": "COINCIDE",
+      "decision": "VALIDACION_MANUAL",
+      "campos_correctos": 3,
+      "campos": 4
+    },
+    {
+      "archivo": "11_alterada.png",
+      "unidad": 12,
+      "condicion": "alterada",
+      "verdad": "VALIDACION_MANUAL",
+      "decision": "VALIDACION_MANUAL",
+      "campos_correctos": 4,
+      "campos": 4
+    },
+    {
+      "archivo": "11_degradada.png",
+      "unidad": 12,
+      "condicion": "degradada",
+      "verdad": "COINCIDE",
+      "decision": "VALIDACION_MANUAL",
+      "campos_correctos": 2,
+      "campos": 4
+    }
+  ],
+  "limpia": {
+    "resultado": "VALIDACION_MANUAL",
+    "detectado": {
+      "ORDEN": "RP-46001",
+      "SKU": "SEC09",
+      "MODELO": "DVO09",
+      "SERIE": "RP-SN-000001"
+    },
+    "esperado": {
+      "ORDEN": "RP-46001",
+      "SKU": "SEC09",
+      "MODELO": "DV09",
+      "SERIE": "RP-SN-000001"
+    },
+    "texto": "ORDEN: RP-46001\nSKU: SEC09\n\nMODELO: DVO09\n\nSERIE: RP-SN-000001\n",
+    "recomendacion": "Mantener bloqueo operativo y derivar a validación manual.",
+    "estado_modificado": false,
+    "recomendacion_id": 21
+  },
+  "alterada": {
+    "resultado": "VALIDACION_MANUAL",
+    "detectado": {
+      "ORDEN": "RP-46001",
+      "SKU": "ERR999",
+      "MODELO": "DVO09",
+      "SERIE": "RP-SN-000001"
+    },
+    "esperado": {
+      "ORDEN": "RP-46001",
+      "SKU": "SEC09",
+      "MODELO": "DV09",
+      "SERIE": "RP-SN-000001"
+    },
+    "texto": "ORDEN: RP-46001\nSKU: ERR999\n\nMODELO: DVO09\n\nSERIE: RP-SN-000001\n",
+    "recomendacion": "Mantener bloqueo operativo y derivar a validación manual.",
+    "estado_modificado": false,
+    "recomendacion_id": 22
+  }
+}

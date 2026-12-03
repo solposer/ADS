@@ -1,0 +1,7 @@
+RIPLEY - LABORATORIO 10
+
+Ejecutar INICIAR_RIPLEY.bat y seleccionar modo demostración. Abrir Analítica y decisiones, Entrenar y evaluar y Plan integral de distribución. Usar 21/10/2026 08:00, tráfico moderado y Asignar pedidos y calcular ETA. Consultar el informe para la guía de pestañas, métricas y evidencias.
+
+Para repetir la validación, pulsar Evaluar escenarios y prueba 2026. Los escenarios son simulados y no modifican la operación.
+
+OCR: instalar Tesseract OCR 5 con idioma eng (https://github.com/tesseract-ocr/tesseract), agregarlo al PATH o usar la ubicación habitual C:\Program Files\Tesseract-OCR. Instalar dependencias del requirements.txt. En Analítica y decisiones, sección Verificación por imagen, introducir ID de unidad y cargar etiqueta. Ejemplos en evidencias/ocr; los nombres 00 corresponden a unidad 1. La etiqueta debe incluir ORDEN, SKU, MODELO y SERIE, uno por línea. El OCR recomienda, no cambia estados ni sustituye al supervisor. Evaluación reproducible: python evaluar_ocr.py (requiere fuente DejaVuSansMono.ttf disponible). No se entrenó el OCR desde cero.

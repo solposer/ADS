@@ -1,0 +1,284 @@
+{
+  "modelo": {
+    "asignados": 10,
+    "camiones": 1,
+    "km": 74.81,
+    "km_pedido": 7.48,
+    "costo_estimado": 249.61,
+    "atrasos_fecha": 0,
+    "rutas": [
+      {
+        "placa": "RI-4111",
+        "vehiculo_id": 11,
+        "kg": 394.5,
+        "m3": 4.31,
+        "uso_kg": 39.45,
+        "uso_m3": 30.79,
+        "km": 74.81,
+        "paradas": [
+          {
+            "pedido": "RP-46019",
+            "pedido_id": 19,
+            "eta": "2026-10-21 08:40:59",
+            "promesa": "2026-10-21",
+            "atraso_fecha": false
+          },
+          {
+            "pedido": "RP-46013",
+            "pedido_id": 13,
+            "eta": "2026-10-21 09:14:22",
+            "promesa": "2026-10-21",
+            "atraso_fecha": false
+          },
+          {
+            "pedido": "RP-46018",
+            "pedido_id": 18,
+            "eta": "2026-10-21 09:51:38",
+            "promesa": "2026-10-21",
+            "atraso_fecha": false
+          },
+          {
+            "pedido": "RP-46014",
+            "pedido_id": 14,
+            "eta": "2026-10-21 10:25:01",
+            "promesa": "2026-10-21",
+            "atraso_fecha": false
+          },
+          {
+            "pedido": "RP-46016",
+            "pedido_id": 16,
+            "eta": "2026-10-21 10:58:25",
+            "promesa": "2026-10-21",
+            "atraso_fecha": false
+          },
+          {
+            "pedido": "RP-46017",
+            "pedido_id": 17,
+            "eta": "2026-10-21 11:21:17",
+            "promesa": "2026-10-21",
+            "atraso_fecha": false
+          },
+          {
+            "pedido": "RP-46020",
+            "pedido_id": 20,
+            "eta": "2026-10-21 11:44:30",
+            "promesa": "2026-10-22",
+            "atraso_fecha": false
+          },
+          {
+            "pedido": "RP-46021",
+            "pedido_id": 21,
+            "eta": "2026-10-21 12:17:55",
+            "promesa": "2026-10-22",
+            "atraso_fecha": false
+          },
+          {
+            "pedido": "RP-46022",
+            "pedido_id": 22,
+            "eta": "2026-10-21 12:51:01",
+            "promesa": "2026-10-22",
+            "atraso_fecha": false
+          },
+          {
+            "pedido": "RP-46015",
+            "pedido_id": 15,
+            "eta": "2026-10-21 13:31:05",
+            "promesa": "2026-10-21",
+            "atraso_fecha": false
+          }
+        ]
+      }
+    ]
+  },
+  "referencia": {
+    "asignados": 10,
+    "camiones": 1,
+    "km": 114.2,
+    "km_pedido": 11.42,
+    "costo_estimado": 328.4,
+    "atrasos_fecha": 0,
+    "rutas": [
+      {
+        "placa": "RI-4111",
+        "vehiculo_id": 11,
+        "kg": 394.5,
+        "m3": 4.31,
+        "uso_kg": 39.45,
+        "uso_m3": 30.79,
+        "km": 114.2,
+        "paradas": [
+          {
+            "pedido": "RP-46013",
+            "pedido_id": 13,
+            "eta": "2026-10-21 08:48:49",
+            "promesa": "2026-10-21",
+            "atraso_fecha": false
+          },
+          {
+            "pedido": "RP-46014",
+            "pedido_id": 14,
+            "eta": "2026-10-21 09:32:47",
+            "promesa": "2026-10-21",
+            "atraso_fecha": false
+          },
+          {
+            "pedido": "RP-46015",
+            "pedido_id": 15,
+            "eta": "2026-10-21 10:43:57",
+            "promesa": "2026-10-21",
+            "atraso_fecha": false
+          },
+          {
+            "pedido": "RP-46016",
+            "pedido_id": 16,
+            "eta": "2026-10-21 11:41:59",
+            "promesa": "2026-10-21",
+            "atraso_fecha": false
+          },
+          {
+            "pedido": "RP-46017",
+            "pedido_id": 17,
+            "eta": "2026-10-21 12:04:50",
+            "promesa": "2026-10-21",
+            "atraso_fecha": false
+          },
+          {
+            "pedido": "RP-46018",
+            "pedido_id": 18,
+            "eta": "2026-10-21 12:36:14",
+            "promesa": "2026-10-21",
+            "atraso_fecha": false
+          },
+          {
+            "pedido": "RP-46019",
+            "pedido_id": 19,
+            "eta": "2026-10-21 13:19:24",
+            "promesa": "2026-10-21",
+            "atraso_fecha": false
+          },
+          {
+            "pedido": "RP-46020",
+            "pedido_id": 20,
+            "eta": "2026-10-21 13:59:50",
+            "promesa": "2026-10-22",
+            "atraso_fecha": false
+          },
+          {
+            "pedido": "RP-46021",
+            "pedido_id": 21,
+            "eta": "2026-10-21 14:33:17",
+            "promesa": "2026-10-22",
+            "atraso_fecha": false
+          },
+          {
+            "pedido": "RP-46022",
+            "pedido_id": 22,
+            "eta": "2026-10-21 15:06:26",
+            "promesa": "2026-10-22",
+            "atraso_fecha": false
+          }
+        ]
+      }
+    ]
+  },
+  "fifo_rutas": {
+    "asignados": 10,
+    "camiones": 1,
+    "km": 74.81,
+    "km_pedido": 7.48,
+    "costo_estimado": 249.61,
+    "atrasos_fecha": 0,
+    "rutas": [
+      {
+        "placa": "RI-4111",
+        "vehiculo_id": 11,
+        "kg": 394.5,
+        "m3": 4.31,
+        "uso_kg": 39.45,
+        "uso_m3": 30.79,
+        "km": 74.81,
+        "paradas": [
+          {
+            "pedido": "RP-46019",
+            "pedido_id": 19,
+            "eta": "2026-10-21 08:40:59",
+            "promesa": "2026-10-21",
+            "atraso_fecha": false
+          },
+          {
+            "pedido": "RP-46013",
+            "pedido_id": 13,
+            "eta": "2026-10-21 09:14:22",
+            "promesa": "2026-10-21",
+            "atraso_fecha": false
+          },
+          {
+            "pedido": "RP-46018",
+            "pedido_id": 18,
+            "eta": "2026-10-21 09:51:38",
+            "promesa": "2026-10-21",
+            "atraso_fecha": false
+          },
+          {
+            "pedido": "RP-46014",
+            "pedido_id": 14,
+            "eta": "2026-10-21 10:25:01",
+            "promesa": "2026-10-21",
+            "atraso_fecha": false
+          },
+          {
+            "pedido": "RP-46016",
+            "pedido_id": 16,
+            "eta": "2026-10-21 10:58:25",
+            "promesa": "2026-10-21",
+            "atraso_fecha": false
+          },
+          {
+            "pedido": "RP-46017",
+            "pedido_id": 17,
+            "eta": "2026-10-21 11:21:17",
+            "promesa": "2026-10-21",
+            "atraso_fecha": false
+          },
+          {
+            "pedido": "RP-46020",
+            "pedido_id": 20,
+            "eta": "2026-10-21 11:44:30",
+            "promesa": "2026-10-22",
+            "atraso_fecha": false
+          },
+          {
+            "pedido": "RP-46021",
+            "pedido_id": 21,
+            "eta": "2026-10-21 12:17:55",
+            "promesa": "2026-10-22",
+            "atraso_fecha": false
+          },
+          {
+            "pedido": "RP-46022",
+            "pedido_id": 22,
+            "eta": "2026-10-21 12:51:01",
+            "promesa": "2026-10-22",
+            "atraso_fecha": false
+          },
+          {
+            "pedido": "RP-46015",
+            "pedido_id": 15,
+            "eta": "2026-10-21 13:31:05",
+            "promesa": "2026-10-21",
+            "atraso_fecha": false
+          }
+        ]
+      }
+    ]
+  },
+  "total": 10,
+  "no_asignados": [],
+  "solver": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "optimalidad_asignacion": true,
+  "brecha": 0.0,
+  "supuestos": "Costo ilustrativo S/100 por vehículo + S/2/km; MILP usa proxy radial, no óptimo global de rutas. ETA encadenado con 13 min de servicio; sin tráfico vial real ni ventanas horarias.",
+  "salida": "2026-10-21 08:00:00",
+  "trafico": "MODERADO",
+  "recomendacion_id": 14
+}
